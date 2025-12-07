@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+backend/target/
+
+# Environment variables (keep .env.example)
+frontend/.env
+backend/.env
+
+# IDE specific (but NOT .kiro - we want to include it!)
+.vscode/
+.idea/
+*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.log
+
+# Maven
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Database
+*.db
+*.sqlite
+
+# Uploads
+backend/uploads/
+
+# NOTE: .kiro directory is INCLUDED in the repository
+# It contains important spec files and project documentation
